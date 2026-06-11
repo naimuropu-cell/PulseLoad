@@ -129,7 +129,7 @@ npm run dev
 
 **Md. Naimur Rahman**
 
-Frontend Developer & Junior Backend Developer
+SQA || Frontend Developer & Junior Backend Developer
 
 Email: naimuropu@gmail.com
 
